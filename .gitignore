@@ -1,0 +1,13 @@
+.DS_Store
+
+# 网站备份含数据库和站点文件
+sitebackup/*
+!sitebackup/.gitkeep
+
+# 本地证书和私钥
+ssl/*.key
+ssl/*.pem
+
+wordpress.zip
+wordpress.zip.sig
+wpcli
