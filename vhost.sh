@@ -26,7 +26,7 @@ PHP_BIN=/Applications/EServer/childApp/php/php-8.4/bin
 NGINX_BIN=/Applications/EServer/childApp/server/nginx/sbin
 MYSQL_BIN_DIR=/Applications/EServer/childApp/server/mysql-8.0/bin
 MYSQL_USER=root
-MYSQL_USER_PASS=
+MYSQL_USER_PASS=463888
 NGINX_VHOST_ROOT=/Users/woo/wwwroot
 NGINX_VHOST_CONFIG_DIR=/Applications/EServer/etc/nginx/conf/vhosts
 
